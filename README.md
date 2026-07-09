@@ -15,3 +15,13 @@ Email : 67219010085@htc.ac.th
 - Capcut
 - Cooking
 - football
+
+# Education
+- College : Hatyai Technical College
+- Program : Information Technology
+- Year : Vocational Certificate (Voc. Cert.3)
+
+#Career Goals
+- Become a Software Developer
+- Learn DevOps
+- Learn Docker
