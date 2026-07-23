@@ -30,3 +30,8 @@ Email : 67219010085@htc.ac.th
 - Reading
 - Coding
 - Movie
+
+# About
+- Name : Akkarachai
+- Nickname : Arm
+- Birthday : 06/04/2007
