@@ -24,4 +24,9 @@ Email : 67219010085@htc.ac.th
 #Career Goals
 - Become a Software Developer
 - Learn DevOps
-- Learn Docker
+- Lear
+
+# My Hoppy
+- Reading
+- Coding
+- Anime
