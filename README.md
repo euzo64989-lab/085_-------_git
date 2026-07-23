@@ -30,3 +30,8 @@ Email : 67219010085@htc.ac.th
 - Reading
 - Coding
 - Movie
+
+# Experience
+- 3 Years of Growth
+- 3 Years of Memorier
+- 3 Years of Sussess
